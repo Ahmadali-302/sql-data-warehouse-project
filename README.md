@@ -1,2 +1,3 @@
-# sql-data-warehouse-project
+# Data Warehouse and Analytics Project
+>Welcome to the **Data Warehouse and Analytics Project** repository! 
 Building a data warehouse with SQL Server, including ETL Processes, data modeling, and analytics.
